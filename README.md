@@ -18,12 +18,12 @@ Right now, my team and I are building **[Share2Fix](https://github.com/dhanushka
 
 When I open an unfamiliar repository, I often start with one question. **Where does this request go?** I built [CodeScope](https://github.com/dhanushka-sys/CodeScope) to trace that path and link each step to the source at a specific commit.
 
-<a href="https://github.com/dhanushka-sys/CodeScope/tree/main/fixtures/next-express-prisma"><picture>
+<picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/trace.png">
   <img width="100%" src="./assets/trace.svg" alt="CodeScope follows the Next.js products page through Express and listProducts to Prisma findMany.">
-</picture></a>
+</picture>
 
-Read the code → [Page](https://github.com/dhanushka-sys/CodeScope/blob/effecc825c10a547bf30cd2c85d0819c05b7b0f3/fixtures/next-express-prisma/app/page.tsx#L2) · [Route](https://github.com/dhanushka-sys/CodeScope/blob/effecc825c10a547bf30cd2c85d0819c05b7b0f3/fixtures/next-express-prisma/server/app.ts#L7-L11) · [Query](https://github.com/dhanushka-sys/CodeScope/blob/effecc825c10a547bf30cd2c85d0819c05b7b0f3/fixtures/next-express-prisma/server/services/products.ts#L5-L7)
+[Sample app](https://github.com/dhanushka-sys/CodeScope/tree/main/fixtures/next-express-prisma) → [Page](https://github.com/dhanushka-sys/CodeScope/blob/effecc825c10a547bf30cd2c85d0819c05b7b0f3/fixtures/next-express-prisma/app/page.tsx#L2) · [Route](https://github.com/dhanushka-sys/CodeScope/blob/effecc825c10a547bf30cd2c85d0819c05b7b0f3/fixtures/next-express-prisma/server/app.ts#L7-L11) · [Query](https://github.com/dhanushka-sys/CodeScope/blob/effecc825c10a547bf30cd2c85d0819c05b7b0f3/fixtures/next-express-prisma/server/services/products.ts#L5-L7)
 
 ## More of my work
 
@@ -40,11 +40,11 @@ Read the code → [Page](https://github.com/dhanushka-sys/CodeScope/blob/effecc8
 
 ## GitHub after dark
 
-I turned 52 weeks of my public GitHub calendar into a city, starting on the left with December 2025. **Each building is a week. Each lit window is one contribution.**
+I turned 52 weeks of [my public GitHub calendar](https://github.com/dhanushka-sys?tab=overview) into a city, starting on the left with December 2025. **Each building is a week. Each lit window is one contribution.**
 
-<a href="https://github.com/dhanushka-sys?tab=overview"><picture>
+<picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/after-dark.png">
   <img width="100%" src="./assets/after-dark.svg" alt="A night skyline with 111 lit windows from 14 December 2025 to 12 December 2026.">
-</picture></a>
+</picture>
 
 [See how I drew the skyline](./scripts/skyline.mjs) · [Explore all repositories](https://github.com/dhanushka-sys?tab=repositories)
