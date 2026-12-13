@@ -16,8 +16,10 @@ const query = `query($login: String!) {
   }
 }`
 
+// Match the profile owner's calendar even when the Actions runner is on UTC.
 const response = JSON.parse(execFileSync('gh', [
-  'api', 'graphql', '-f', 'query=' + query, '-f', 'login=dhanushka-sys',
+  'api', 'graphql', '-H', 'Time-Zone: Asia/Colombo',
+  '-f', 'query=' + query, '-f', 'login=dhanushka-sys',
 ], { encoding: 'utf8', timeout: 30000 }))
 if (response.errors?.length) throw Error('GitHub returned an incomplete response')
 

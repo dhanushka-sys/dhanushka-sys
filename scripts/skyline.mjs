@@ -9,7 +9,8 @@ const label = new Intl.DateTimeFormat('en-GB', {
 
 function readCalendar({ weeks, totalContributions }) {
   const days = weeks.flatMap(week => week.contributionDays)
-  assert(days.length >= 365 && days.length <= 367, 'Expected a full year of contributions')
+  // GitHub can include a partial week or 53 complete Sunday-to-Saturday weeks.
+  assert(days.length >= 365 && days.length <= 53 * 7, 'Expected a full year of contributions')
   const start = Date.parse(days[0].date)
   let sum = 0
   for (const [i, { date, contributionCount }] of days.entries()) {

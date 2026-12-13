@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="282" viewBox="0 0 1200 282" role="img" aria-labelledby="title desc">
-<title id="title">Dhanushka’s GitHub calendar · 14 Dec 2025 – 13 Dec 2026</title>
-<desc id="desc">From left to right, 53 weekly towers with 1735 illuminated windows, one per contribution.</desc>
+<title id="title">Dhanushka’s GitHub calendar · 14 Dec 2025 – 14 Dec 2026</title>
+<desc id="desc">From left to right, 53 weekly towers with 1746 illuminated windows, one per contribution.</desc>
 <defs>
  <clipPath id="frame"><rect width="1200" height="282" rx="22"/></clipPath>
  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#080c25"/><stop offset=".5" stop-color="#303580"/><stop offset=".78" stop-color="#ad6ac0"/><stop offset="1" stop-color="#25183f"/></linearGradient>
@@ -78,24 +78,24 @@
       <g class="lamp0"><use xlink:href="#lit" x="13" y="2"/><use xlink:href="#lit" x="7" y="2"/></g>
     </g>
   </g>
-<g transform="translate(137.40 145) scale(0.9793 1)">
-    <title>Week 7 · 4 contributions</title>
-    <path fill="#14183c" d="M0 0h21v71H0Z"/>
-    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 71V0h20"/>
+<g transform="translate(137.40 148) scale(0.9793 1)">
+    <title>Week 7 · 3 contributions</title>
+    <path fill="#14183c" d="M0 0h21v68H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 68V0h20"/>
 
-    <g transform="translate(2 5) scale(0.94444 1.18000)">
+    <g transform="translate(2 5) scale(0.94444 1.12000)">
       <rect width="18" height="50" fill="url(#windows)"/>
-      <g class="lamp2"><use xlink:href="#lit" x="1" y="22"/><use xlink:href="#lit" x="13" y="42"/><use xlink:href="#lit" x="13" y="12"/><use xlink:href="#lit" x="7" y="22"/></g>
+      <g class="lamp2"><use xlink:href="#lit" x="1" y="22"/><use xlink:href="#lit" x="13" y="42"/><use xlink:href="#lit" x="13" y="12"/></g>
     </g>
   </g>
-<g transform="translate(159.96 158) scale(0.9793 1)">
-    <title>Week 8 · 1 contribution</title>
-    <path fill="#1d2052" d="M0 0h21v58H0Z"/>
-    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 58V0h20"/>
+<g transform="translate(159.96 152) scale(0.9793 1)">
+    <title>Week 8 · 2 contributions</title>
+    <path fill="#1d2052" d="M0 0h21v64H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 64V0h20"/>
     <path fill="#21214f" d="M3 0v-7h6v-9h2v9h6v7Z"/>
-    <g transform="translate(2 5) scale(0.94444 1.15000)">
-      <rect width="18" height="40" fill="url(#windows)"/>
-      <g class="lamp1"><use xlink:href="#lit" x="7" y="22"/></g>
+    <g transform="translate(2 5) scale(0.94444 1.04000)">
+      <rect width="18" height="50" fill="url(#windows)"/>
+      <g class="lamp0"><use xlink:href="#lit" x="13" y="32"/></g><g class="lamp1"><use xlink:href="#lit" x="1" y="32"/></g>
     </g>
   </g>
 <g transform="translate(182.53 168) scale(0.9793 1)">
@@ -538,14 +538,14 @@
       <g class="lamp0"><use xlink:href="#lit" x="1" y="12"/><use xlink:href="#lit" x="1" y="42"/><use xlink:href="#lit" x="7" y="62"/><use xlink:href="#lit" x="13" y="42"/><use xlink:href="#lit" x="13" y="22"/><use xlink:href="#lit" x="19" y="42"/><use xlink:href="#lit" x="19" y="22"/></g><g class="lamp1"><use xlink:href="#lit" x="1" y="52"/><use xlink:href="#lit" x="19" y="32"/><use xlink:href="#lit" x="13" y="32"/></g><g class="lamp2"><use xlink:href="#lit" x="19" y="12"/><use xlink:href="#lit" x="7" y="12"/><use xlink:href="#lit" x="7" y="52"/><use xlink:href="#lit" x="19" y="62"/><use xlink:href="#lit" x="1" y="2"/><use xlink:href="#lit" x="13" y="2"/><use xlink:href="#lit" x="7" y="22"/><use xlink:href="#lit" x="1" y="62"/></g>
     </g>
   </g>
-<g transform="translate(1175.43 142) scale(0.9793 1)">
-    <title>Week 53 · 5 contributions</title>
-    <path fill="#21204a" d="M0 0h21v74H0Z"/>
-    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 74V0h20"/>
+<g transform="translate(1175.43 127) scale(0.9793 1)">
+    <title>Week 53 · 16 contributions</title>
+    <path fill="#21204a" d="M0 0h21v89H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 89V0h20"/>
 
-    <g transform="translate(2 5) scale(0.94444 1.03333)">
-      <rect width="18" height="60" fill="url(#windows)"/>
-      <g class="lamp1"><use xlink:href="#lit" x="1" y="32"/><use xlink:href="#lit" x="13" y="52"/><use xlink:href="#lit" x="7" y="52"/><use xlink:href="#lit" x="1" y="2"/><use xlink:href="#lit" x="7" y="2"/></g>
+    <g transform="translate(2 5) scale(0.94444 0.96250)">
+      <rect width="18" height="80" fill="url(#windows)"/>
+      <g class="lamp0"><use xlink:href="#lit" x="1" y="72"/><use xlink:href="#lit" x="13" y="52"/></g><g class="lamp1"><use xlink:href="#lit" x="1" y="42"/><use xlink:href="#lit" x="13" y="72"/><use xlink:href="#lit" x="7" y="72"/><use xlink:href="#lit" x="7" y="2"/><use xlink:href="#lit" x="13" y="2"/><use xlink:href="#lit" x="7" y="52"/><use xlink:href="#lit" x="13" y="62"/></g><g class="lamp2"><use xlink:href="#lit" x="1" y="62"/><use xlink:href="#lit" x="13" y="32"/><use xlink:href="#lit" x="13" y="22"/><use xlink:href="#lit" x="13" y="12"/><use xlink:href="#lit" x="1" y="52"/><use xlink:href="#lit" x="1" y="22"/><use xlink:href="#lit" x="1" y="32"/></g>
     </g>
   </g>
 
@@ -555,5 +555,5 @@
  <path d="M0 216H1200" stroke="#0c1230" stroke-width="9"/>
  <path d="M0 212H1200" stroke="#8184d6" stroke-width="2"/>
  <g class="car"><path d="M0 211v-6h6l6-7h15l7 7h6v6Z" fill="#090c20"/><path d="M5 206L-53 211H5Z" fill="#c9faff" opacity=".62"/><circle cx="3" cy="207" r="2" fill="white"/><circle cx="38" cy="207" r="2" fill="#ff706d"/></g><g class="car"><path d="M0 211v-6h6l6-7h15l7 7h6v6Z" fill="#090c20"/><path d="M5 206L-53 211H5Z" fill="#c9faff" opacity=".62"/><circle cx="3" cy="207" r="2" fill="white"/><circle cx="38" cy="207" r="2" fill="#ff706d"/></g>
- <g font-family="Arial,sans-serif" font-size="24" letter-spacing="1" font-weight="700" fill="#b6edff"><text x="32" y="39">14 Dec 2025 – 13 Dec 2026</text><text x="1168" y="39" text-anchor="end" fill="#ffe496">1,735 contributions</text></g>
+ <g font-family="Arial,sans-serif" font-size="24" letter-spacing="1" font-weight="700" fill="#b6edff"><text x="32" y="39">14 Dec 2025 – 14 Dec 2026</text><text x="1168" y="39" text-anchor="end" fill="#ffe496">1,746 contributions</text></g>
 </g></svg>

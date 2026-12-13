@@ -31,6 +31,14 @@ test('one window per contribution in each week, even with partial weeks and a le
   assert.doesNotMatch(still, /animation|@keyframes/)
 })
 
+test('a calendar with 53 complete weeks includes the last Saturday', () => {
+  const data = calendar({ 371: 5 }, 372)
+  data.weeks.shift() // Drop the leading Saturday.
+  const { animated } = renderSkyline(data)
+  assert.match(animated, /Week 53 · 5 contributions/)
+  assert.match(animated, /31 Dec 2023 – 4 Jan 2025/)
+})
+
 test('an inactive year has no fake windows', () => {
   const { animated } = renderSkyline(calendar({}, 365))
   assert.doesNotMatch(animated, /xlink:href="#lit"/)
