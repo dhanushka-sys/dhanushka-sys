@@ -40,11 +40,11 @@ When I open an unfamiliar repository, I often start with one question. **Where d
 
 ## GitHub after dark
 
-I turned 52 weeks of [my public GitHub calendar](https://github.com/dhanushka-sys?tab=overview) into a city, starting on the left with December 2025. **Each building is a week. Each lit window is one contribution.**
+**Each building is a week. Each lit window is one contribution.** Every morning, GitHub Actions redraws the past year of [my GitHub activity](https://github.com/dhanushka-sys?tab=overview), including anonymous counts from private repositories. The newest week is on the right.
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/after-dark.png">
-  <img width="100%" src="./assets/after-dark.svg" alt="A night skyline with 111 lit windows from 14 December 2025 to 12 December 2026.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/after-dark-still.svg">
+  <img width="100%" src="./assets/after-dark.svg" alt="A night skyline of my past year on GitHub, with one illuminated window for every contribution.">
 </picture>
 
-[See how I drew the skyline](./scripts/skyline.mjs) · [Explore all repositories](https://github.com/dhanushka-sys?tab=repositories)
+[See how I drew the skyline](./scripts/skyline.mjs) · [Daily updates](https://github.com/dhanushka-sys/dhanushka-sys/actions/workflows/skyline.yml) · [Explore all repositories](https://github.com/dhanushka-sys?tab=repositories)

@@ -1,0 +1,38 @@
+name: Refresh contribution skyline
+
+on:
+  schedule:
+    - cron: '17 0 * * *' # 05:47 in Sri Lanka
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-skyline
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'dhanushka-sys/dhanushka-sys' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Test the skyline
+        run: node --test scripts/skyline.test.mjs
+      - name: Render the latest GitHub contribution calendar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/refresh-skyline.mjs
+      - name: Publish changed artwork
+        run: |
+          git add -- assets/after-dark.svg assets/after-dark-still.svg
+          if git diff --cached --quiet; then
+            echo "The skyline is already current."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh contribution skyline"
+          git push origin HEAD:main
