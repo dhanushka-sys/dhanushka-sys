@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="284" viewBox="0 0 1200 284" role="img" aria-labelledby="t d">
+<title id="t">CodeScope request trace</title>
+<desc id="d">Next.js ProductsPage fetches /api/products. The Express handler calls listProducts, which queries the product table with Prisma findMany.</desc>
+<defs>
+ <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.3" fill="#8282b8" opacity=".26"/></pattern>
+ <linearGradient id="track" x2="1" y2="0"><stop offset="0" stop-color="#76eed2"/><stop offset="0.3333333333333333" stop-color="#8cceff"/><stop offset="0.6666666666666666" stop-color="#b7a2ff"/><stop offset="1" stop-color="#ffb389"/></linearGradient><radialGradient id="spark"><stop stop-color="#73feec" stop-opacity=".96"/><stop offset="1" stop-color="#73feec" stop-opacity="0"/></radialGradient>
+ <radialGradient id="fog0"><stop stop-color="#76eed2" stop-opacity=".96"/><stop offset="1" stop-color="#76eed2" stop-opacity="0"/></radialGradient><radialGradient id="fog1"><stop stop-color="#8cceff" stop-opacity=".96"/><stop offset="1" stop-color="#8cceff" stop-opacity="0"/></radialGradient><radialGradient id="fog2"><stop stop-color="#b7a2ff" stop-opacity=".96"/><stop offset="1" stop-color="#b7a2ff" stop-opacity="0"/></radialGradient><radialGradient id="fog3"><stop stop-color="#ffb389" stop-opacity=".96"/><stop offset="1" stop-color="#ffb389" stop-opacity="0"/></radialGradient>
+ <style>
+ text{font-family:Arial,'Liberation Sans',sans-serif;text-anchor:middle}
+ .pulse{animation:pulse 7s ease-out infinite}
+ @keyframes pulse{0%{opacity:.9;transform:scale(.96)}14%,100%{opacity:0;transform:scale(1.42)}}
+ .packet{opacity:0;animation:ride 7s linear infinite}
+ @keyframes ride{0%,5%{transform:translateX(0);opacity:0}8%,22%{opacity:1}25%,30%{transform:translateX(300px);opacity:0}33%,47%{opacity:1}50%,55%{transform:translateX(600px);opacity:0}58%,72%{opacity:1}75%,100%{transform:translateX(900px);opacity:0}}
+ .line{stroke-dasharray:6 14;animation:run 1.2s infinite linear}
+ @keyframes run{to{stroke-dashoffset:-40}}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important}.pulse{opacity:.25}}
+ </style>
+</defs>
+<rect width="1200" height="284" rx="22" fill="#101126"/>
+<rect width="1200" height="284" rx="22" fill="url(#grid)"/>
+<path d="M150 102H1050" stroke="url(#track)" stroke-width="4" opacity=".38"/>
+<path class="line" d="M150 102H1050" stroke="url(#track)" stroke-width="3"/>
+<g transform="translate(150 102)"><g class="packet"><circle r="31" fill="url(#spark)"/><path d="M-42 0H0" stroke="#a4ffea" stroke-width="4"/><circle r="7" fill="white"/></g></g>
+<g transform="translate(150 102)">
+  <circle r="97" opacity=".2" fill="url(#fog0)"/>
+  <circle class="pulse" style="animation-delay:0s" r="57" fill="none" stroke="#76eed2" stroke-width="3"/>
+  <circle r="56" fill="#141731" stroke="#76eed2" stroke-width="2"/>
+  <g stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" stroke="#76eed2" fill="none"><rect x="-33" y="-26" width="66" height="52" rx="6"/><path d="M-33-10h66M-24-18h3m5 0h3m5 0h3M-9 0l-9 8 9 8M9 0l9 8-9 8"/></g>
+  <text y="110" font-size="34" fill="#f6f7ff" font-weight="700">Next.js</text>
+  <text y="148" style="font-family:Consolas,'Liberation Mono',monospace" font-size="26" fill="#76eed2">ProductsPage</text>
+</g>
+<g transform="translate(450 102)">
+  <circle r="97" opacity=".2" fill="url(#fog1)"/>
+  <circle class="pulse" style="animation-delay:1.75s" r="57" fill="none" stroke="#8cceff" stroke-width="3"/>
+  <circle r="56" fill="#141731" stroke="#8cceff" stroke-width="2"/>
+  <g stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" stroke="#8cceff" fill="none"><path d="M-30-15h44m-12-12 12 12L2-3m28 18h-44m12-12-12 12 12 12"/></g>
+  <text y="110" font-size="34" fill="#f6f7ff" font-weight="700">Express</text>
+  <text y="148" style="font-family:Consolas,'Liberation Mono',monospace" font-size="26" fill="#8cceff">/api/products</text>
+</g>
+<g transform="translate(750 102)">
+  <circle r="97" opacity=".2" fill="url(#fog2)"/>
+  <circle class="pulse" style="animation-delay:3.5s" r="57" fill="none" stroke="#b7a2ff" stroke-width="3"/>
+  <circle r="56" fill="#141731" stroke="#b7a2ff" stroke-width="2"/>
+  <g stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" stroke="#b7a2ff" fill="none"><path d="M-10-28C-30-28-10 0-32 0-10 0-30 28-10 28M10-28C30-28 10 0 32 0 10 0 30 28 10 28"/><circle r="3"/></g>
+  <text y="110" font-size="34" fill="#f6f7ff" font-weight="700">Service</text>
+  <text y="148" style="font-family:Consolas,'Liberation Mono',monospace" font-size="26" fill="#b7a2ff">listProducts()</text>
+</g>
+<g transform="translate(1050 102)">
+  <circle r="97" opacity=".2" fill="url(#fog3)"/>
+  <circle class="pulse" style="animation-delay:5.25s" r="57" fill="none" stroke="#ffb389" stroke-width="3"/>
+  <circle r="56" fill="#141731" stroke="#ffb389" stroke-width="2"/>
+  <g stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" stroke="#ffb389" fill="none"><ellipse cy="-20" rx="28" ry="10"/><path d="M-28-20v40a28 10 0 0 0 56 0v-40M-28 0a28 10 0 0 0 56 0"/></g>
+  <text y="110" font-size="34" fill="#f6f7ff" font-weight="700">Prisma</text>
+  <text y="148" style="font-family:Consolas,'Liberation Mono',monospace" font-size="26" fill="#ffb389">findMany()</text>
+</g>
+</svg>

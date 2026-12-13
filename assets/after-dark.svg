@@ -1,0 +1,457 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="282" viewBox="0 0 1200 282" role="img" aria-labelledby="title desc">
+<title id="title">Dhanushka’s public GitHub calendar · 14 Dec 2025 – 12 Dec 2026</title>
+<desc id="desc">From left to right, 52 weekly towers with 111 illuminated windows, one per contribution.</desc>
+<defs>
+ <clipPath id="frame"><rect width="1200" height="282" rx="22"/></clipPath>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#080c25"/><stop offset=".5" stop-color="#303580"/><stop offset=".78" stop-color="#ad6ac0"/><stop offset="1" stop-color="#25183f"/></linearGradient>
+ <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#463c89"/><stop offset="1" stop-color="#0d112e"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#8fe4ff" stop-opacity=".86"/><stop offset="1" stop-color="#5882ef" stop-opacity="0"/></radialGradient>
+ <radialGradient id="glow"><stop stop-color="#ffad72"/><stop offset="1" stop-color="#ff8646" stop-opacity="0"/></radialGradient>
+ <pattern id="windows" x="3" y="6" width="6" height="10" patternUnits="userSpaceOnUse"><rect width="3.6" height="5.5" fill="#0c1336"/></pattern>
+ <g id="lit"><circle cx="2" cy="3" r="8" fill="url(#glow)"/><rect width="3.6" height="5.5" fill="#ffe496"/></g>
+ <style>
+ .lamp0{animation:blink 3s ease-in-out infinite alternate}
+ .lamp2{animation:blink 5s -2s ease-in-out infinite alternate}
+ @keyframes blink{to{opacity:.55}}
+ .water{animation:drift 4s infinite alternate ease-in-out}
+ @keyframes drift{from{transform:translateX(-10px)}to{transform:translateX(10px);opacity:.35}}
+ .air{animation:fly 34s infinite linear}
+ @keyframes fly{from{transform:translateX(-200px)}to{transform:translateX(1340px)}}
+ .car{animation:drive 14s -5s infinite linear}
+ @keyframes drive{from{transform:translateX(1290px)}to{transform:translateX(-70px)}}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+ </style>
+</defs>
+<g clip-path="url(#frame)">
+ <rect width="1200" height="282" fill="url(#sky)"/>
+ <g fill="#d3deff"><circle cx="6" cy="118" r="0.7" opacity=".3"/><circle cx="894" cy="77" r="1.1" opacity=".4"/><circle cx="1187" cy="107" r="1.5" opacity=".4"/><circle cx="286" cy="126" r="0.7" opacity=".6"/><circle cx="791" cy="91" r="1.1" opacity=".9"/><circle cx="274" cy="37" r="1.5" opacity=".8"/><circle cx="248" cy="32" r="0.7" opacity=".4"/><circle cx="323" cy="85" r="1.1" opacity=".4"/><circle cx="68" cy="5" r="1.5" opacity=".5"/><circle cx="1093" cy="43" r="0.7" opacity=".6"/><circle cx="173" cy="89" r="1.1" opacity=".9"/><circle cx="1164" cy="19" r="1.5" opacity=".3"/><circle cx="683" cy="119" r="0.7" opacity=".3"/><circle cx="978" cy="1" r="1.1" opacity=".8"/><circle cx="833" cy="126" r="1.5" opacity=".8"/><circle cx="87" cy="101" r="0.7" opacity=".7"/><circle cx="120" cy="120" r="1.1" opacity=".6"/><circle cx="303" cy="100" r="1.5" opacity=".9"/><circle cx="311" cy="28" r="0.7" opacity=".4"/><circle cx="1190" cy="112" r="1.1" opacity=".4"/><circle cx="545" cy="28" r="1.5" opacity=".8"/><circle cx="23" cy="28" r="0.7" opacity=".8"/><circle cx="11" cy="96" r="1.1" opacity=".9"/><circle cx="829" cy="68" r="1.5" opacity=".9"/><circle cx="1092" cy="9" r="0.7" opacity=".8"/><circle cx="650" cy="2" r="1.1" opacity=".8"/><circle cx="565" cy="78" r="1.5" opacity=".5"/><circle cx="1028" cy="67" r="0.7" opacity=".9"/><circle cx="1181" cy="106" r="1.1" opacity=".3"/><circle cx="1122" cy="23" r="1.5" opacity=".5"/><circle cx="183" cy="26" r="0.7" opacity=".9"/><circle cx="372" cy="17" r="1.1" opacity=".3"/><circle cx="424" cy="51" r="1.5" opacity=".3"/><circle cx="462" cy="21" r="0.7" opacity=".4"/><circle cx="842" cy="12" r="1.1" opacity=".9"/><circle cx="1112" cy="20" r="1.5" opacity=".4"/><circle cx="1078" cy="67" r="0.7" opacity=".7"/><circle cx="1022" cy="5" r="1.1" opacity=".4"/><circle cx="956" cy="126" r="1.5" opacity=".7"/><circle cx="761" cy="125" r="0.7" opacity=".9"/><circle cx="762" cy="67" r="1.1" opacity=".4"/><circle cx="117" cy="95" r="1.5" opacity=".4"/><circle cx="349" cy="68" r="0.7" opacity=".5"/><circle cx="406" cy="3" r="1.1" opacity=".3"/><circle cx="1002" cy="55" r="1.5" opacity=".5"/><circle cx="818" cy="133" r="0.7" opacity=".7"/><circle cx="704" cy="13" r="1.1" opacity=".5"/><circle cx="230" cy="91" r="1.5" opacity=".8"/><circle cx="457" cy="127" r="0.7" opacity=".3"/><circle cx="553" cy="55" r="1.1" opacity=".6"/><circle cx="439" cy="34" r="1.5" opacity=".9"/><circle cx="1129" cy="120" r="0.7" opacity=".8"/><circle cx="930" cy="75" r="1.1" opacity=".3"/><circle cx="862" cy="111" r="1.5" opacity=".3"/><circle cx="1190" cy="123" r="0.7" opacity=".7"/><circle cx="273" cy="2" r="1.1" opacity=".9"/><circle cx="113" cy="127" r="1.5" opacity=".7"/><circle cx="473" cy="20" r="0.7" opacity=".7"/><circle cx="784" cy="71" r="1.1" opacity=".7"/><circle cx="1062" cy="79" r="1.5" opacity=".3"/><circle cx="954" cy="122" r="0.7" opacity=".5"/><circle cx="330" cy="51" r="1.1" opacity=".4"/><circle cx="1163" cy="76" r="1.5" opacity=".9"/><circle cx="481" cy="110" r="0.7" opacity=".4"/><circle cx="1188" cy="15" r="1.1" opacity=".8"/><circle cx="180" cy="87" r="1.5" opacity=".7"/><circle cx="305" cy="99" r="0.7" opacity=".8"/><circle cx="285" cy="16" r="1.1" opacity=".8"/><circle cx="924" cy="62" r="1.5" opacity=".5"/><circle cx="603" cy="67" r="0.7" opacity=".6"/><circle cx="344" cy="80" r="1.1" opacity=".3"/><circle cx="7" cy="74" r="1.5" opacity=".3"/><circle cx="767" cy="68" r="0.7" opacity=".3"/><circle cx="1121" cy="89" r="1.1" opacity=".4"/><circle cx="809" cy="102" r="1.5" opacity=".5"/><circle cx="1196" cy="142" r="0.7" opacity=".4"/><circle cx="1005" cy="114" r="1.1" opacity=".4"/><circle cx="1105" cy="13" r="1.5" opacity=".9"/><circle cx="820" cy="120" r="0.7" opacity=".6"/><circle cx="388" cy="116" r="1.1" opacity=".8"/><circle cx="82" cy="85" r="1.5" opacity=".4"/><circle cx="716" cy="89" r="0.7" opacity=".8"/><circle cx="361" cy="63" r="1.1" opacity=".6"/><circle cx="199" cy="57" r="1.5" opacity=".7"/><circle cx="752" cy="131" r="0.7" opacity=".5"/><circle cx="526" cy="88" r="1.1" opacity=".8"/><circle cx="1162" cy="88" r="1.5" opacity=".9"/><circle cx="85" cy="95" r="0.7" opacity=".6"/><circle cx="643" cy="105" r="1.1" opacity=".6"/><circle cx="237" cy="104" r="1.5" opacity=".6"/><circle cx="93" cy="130" r="0.7" opacity=".8"/><circle cx="232" cy="27" r="1.1" opacity=".8"/><circle cx="990" cy="34" r="1.5" opacity=".6"/><circle cx="336" cy="12" r="0.7" opacity=".3"/><circle cx="750" cy="73" r="1.1" opacity=".7"/><circle cx="630" cy="81" r="1.5" opacity=".6"/><circle cx="478" cy="9" r="0.7" opacity=".6"/><circle cx="1113" cy="63" r="1.1" opacity=".7"/><circle cx="160" cy="36" r="1.5" opacity=".5"/><circle cx="1010" cy="82" r="0.7" opacity=".5"/><circle cx="981" cy="116" r="1.1" opacity=".4"/><circle cx="365" cy="71" r="1.5" opacity=".3"/><circle cx="593" cy="68" r="0.7" opacity=".5"/><circle cx="37" cy="7" r="1.1" opacity=".6"/><circle cx="681" cy="35" r="1.5" opacity=".8"/><circle cx="695" cy="31" r="0.7" opacity=".7"/><circle cx="1118" cy="12" r="1.1" opacity=".4"/><circle cx="850" cy="21" r="1.5" opacity=".6"/><circle cx="255" cy="104" r="0.7" opacity=".7"/><circle cx="273" cy="58" r="1.1" opacity=".5"/><circle cx="884" cy="133" r="1.5" opacity=".5"/><circle cx="1008" cy="76" r="0.7" opacity=".4"/><circle cx="946" cy="55" r="1.1" opacity=".7"/><circle cx="254" cy="66" r="1.5" opacity=".8"/><circle cx="1182" cy="59" r="0.7" opacity=".7"/><circle cx="149" cy="33" r="1.1" opacity=".3"/><circle cx="1057" cy="94" r="1.5" opacity=".3"/><circle cx="44" cy="49" r="0.7" opacity=".9"/><circle cx="545" cy="34" r="1.1" opacity=".7"/><circle cx="820" cy="126" r="1.5" opacity=".5"/><circle cx="1164" cy="26" r="0.7" opacity=".6"/><circle cx="881" cy="94" r="1.1" opacity=".8"/><circle cx="889" cy="2" r="1.5" opacity=".9"/><circle cx="209" cy="76" r="0.7" opacity=".6"/><circle cx="271" cy="8" r="1.1" opacity=".8"/><circle cx="781" cy="107" r="1.5" opacity=".4"/><circle cx="272" cy="42" r="0.7" opacity=".9"/><circle cx="118" cy="80" r="1.1" opacity=".6"/><circle cx="856" cy="126" r="1.5" opacity=".4"/><circle cx="442" cy="144" r="0.7" opacity=".4"/><circle cx="210" cy="58" r="1.1" opacity=".4"/><circle cx="131" cy="21" r="1.5" opacity=".7"/><circle cx="594" cy="145" r="0.7" opacity=".8"/><circle cx="241" cy="139" r="1.1" opacity=".6"/><circle cx="129" cy="80" r="1.5" opacity=".8"/><circle cx="998" cy="23" r="0.7" opacity=".9"/><circle cx="925" cy="123" r="1.1" opacity=".4"/><circle cx="168" cy="98" r="1.5" opacity=".4"/></g>
+ <circle cx="805" cy="93" r="160" fill="url(#halo)"/>
+ <circle cx="805" cy="93" r="47" fill="#cbf4ff"/>
+ <g class="air"><path d="M0 61h120" stroke="#9cc0f0" opacity=".5"/><path fill="#e7eaff" d="M103 61l-5-6h4l6 4h6l-8-11h5l12 11h9l4 3-4 1h-28Z"/></g>
+ <path d="M0 162L80 108 116 116 190 88 254 121 324 110 396 124 478 92 530 115 650 68 743 136 820 99 850 113 963 71 1030 117 1200 89V220H0Z" fill="#3a3670" opacity=".85"/>
+ <path d="M0 190L70 132 180 151 256 110 300 138 376 145 519 105 689 137 777 111 820 138 933 112 1002 159 1104 106 1200 140V220H0Z" fill="#32285f"/>
+ <g transform="translate(3 186)">
+    <title>Week 1 · 0 contributions</title>
+    <path fill="#1d2052" d="M0 0h21v30H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 30V0h20"/>
+
+    <rect x="3" y="6" width="17" height="20" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(26 180)">
+    <title>Week 2 · 0 contributions</title>
+    <path fill="#21204a" d="M0 0h21v36H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 36V0h20"/>
+    <path fill="#21214f" d="M3 0v-7h6v-9h2v9h6v7Z"/>
+    <rect x="3" y="6" width="17" height="20" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(49 171)">
+    <title>Week 3 · 0 contributions</title>
+    <path fill="#1d2052" d="M0 0h21v45H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 45V0h20"/>
+
+    <rect x="3" y="6" width="17" height="30" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(72 141)">
+    <title>Week 4 · 0 contributions</title>
+    <path fill="#21204a" d="M0 0h21v75H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 75V0h20"/>
+    <path fill="#21214f" d="M3 0v-7h6v-9h2v9h6v7Z"/>
+    <rect x="3" y="6" width="17" height="60" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(95 136)">
+    <title>Week 5 · 0 contributions</title>
+    <path fill="#172051" d="M0 0h21v80H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 80V0h20"/>
+    <path fill="#21214f" d="M3 0v-7h6v-9h2v9h6v7Z"/>
+    <rect x="3" y="6" width="17" height="70" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(118 137)">
+    <title>Week 6 · 0 contributions</title>
+    <path fill="#21204a" d="M0 0h21v79H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 79V0h20"/>
+
+    <rect x="3" y="6" width="17" height="70" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(141 150)">
+    <title>Week 7 · 0 contributions</title>
+    <path fill="#1d2052" d="M0 0h21v66H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 66V0h20"/>
+    <path fill="#21214f" d="M3 0v-7h6v-9h2v9h6v7Z"/>
+    <rect x="3" y="6" width="17" height="50" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(164 174)">
+    <title>Week 8 · 0 contributions</title>
+    <path fill="#1d2052" d="M0 0h21v42H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 42V0h20"/>
+    <path fill="#21214f" d="M3 0v-7h6v-9h2v9h6v7Z"/>
+    <rect x="3" y="6" width="17" height="30" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(187 137)">
+    <title>Week 9 · 0 contributions</title>
+    <path fill="#1d2052" d="M0 0h21v79H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 79V0h20"/>
+    <path fill="#21214f" d="M3 0v-7h6v-9h2v9h6v7Z"/>
+    <rect x="3" y="6" width="17" height="70" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(210 126)">
+    <title>Week 10 · 0 contributions</title>
+    <path fill="#172051" d="M0 0h21v90H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 90V0h20"/>
+
+    <rect x="3" y="6" width="17" height="80" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(233 139)">
+    <title>Week 11 · 0 contributions</title>
+    <path fill="#14183c" d="M0 0h21v77H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 77V0h20"/>
+
+    <rect x="3" y="6" width="17" height="60" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(256 152)">
+    <title>Week 12 · 0 contributions</title>
+    <path fill="#1d2052" d="M0 0h21v64H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 64V0h20"/>
+    <path fill="#21214f" d="M3 0v-7h6v-9h2v9h6v7Z"/>
+    <rect x="3" y="6" width="17" height="50" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(279 142)">
+    <title>Week 13 · 6 contributions</title>
+    <path fill="#1d2052" d="M0 0h21v74H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 74V0h20"/>
+
+    <rect x="3" y="6" width="17" height="60" fill="url(#windows)"/>
+    <use xlink:href="#lit" x="3" y="16" class="lamp1"/><use xlink:href="#lit" x="15" y="46" class="lamp2"/><use xlink:href="#lit" x="15" y="16" class="lamp1"/><use xlink:href="#lit" x="15" y="26" class="lamp0"/><use xlink:href="#lit" x="3" y="6" class="lamp0"/><use xlink:href="#lit" x="15" y="56" class="lamp1"/>
+  </g>
+<g transform="translate(302 76)">
+    <title>Week 14 · 24 contributions</title>
+    <path fill="#21204a" d="M0 0h21v140H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 140V0h20"/>
+    <path fill="#21214f" d="M3 0v-7h6v-9h2v9h6v7Z"/>
+    <rect x="3" y="6" width="17" height="130" fill="url(#windows)"/>
+    <use xlink:href="#lit" x="15" y="86" class="lamp1"/><use xlink:href="#lit" x="15" y="76" class="lamp2"/><use xlink:href="#lit" x="15" y="6" class="lamp2"/><use xlink:href="#lit" x="3" y="26" class="lamp0"/><use xlink:href="#lit" x="15" y="106" class="lamp1"/><use xlink:href="#lit" x="9" y="66" class="lamp1"/><use xlink:href="#lit" x="15" y="116" class="lamp1"/><use xlink:href="#lit" x="9" y="106" class="lamp1"/><use xlink:href="#lit" x="3" y="126" class="lamp1"/><use xlink:href="#lit" x="3" y="6" class="lamp1"/><use xlink:href="#lit" x="3" y="66" class="lamp0"/><use xlink:href="#lit" x="15" y="126" class="lamp2"/><use xlink:href="#lit" x="3" y="86" class="lamp1"/><use xlink:href="#lit" x="3" y="36" class="lamp0"/><use xlink:href="#lit" x="15" y="66" class="lamp0"/><use xlink:href="#lit" x="3" y="76" class="lamp2"/><use xlink:href="#lit" x="9" y="6" class="lamp1"/><use xlink:href="#lit" x="9" y="126" class="lamp1"/><use xlink:href="#lit" x="9" y="56" class="lamp0"/><use xlink:href="#lit" x="3" y="16" class="lamp0"/><use xlink:href="#lit" x="3" y="116" class="lamp1"/><use xlink:href="#lit" x="9" y="46" class="lamp1"/><use xlink:href="#lit" x="15" y="36" class="lamp1"/><use xlink:href="#lit" x="15" y="26" class="lamp2"/>
+  </g>
+<g transform="translate(325 141)">
+    <title>Week 15 · 2 contributions</title>
+    <path fill="#14183c" d="M0 0h21v75H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 75V0h20"/>
+    <path fill="#21214f" d="M3 0v-7h6v-9h2v9h6v7Z"/>
+    <rect x="3" y="6" width="17" height="60" fill="url(#windows)"/>
+    <use xlink:href="#lit" x="9" y="36" class="lamp0"/><use xlink:href="#lit" x="9" y="46" class="lamp2"/>
+  </g>
+<g transform="translate(348 150)">
+    <title>Week 16 · 0 contributions</title>
+    <path fill="#172051" d="M0 0h21v66H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 66V0h20"/>
+    <path fill="#21214f" d="M3 0v-7h6v-9h2v9h6v7Z"/>
+    <rect x="3" y="6" width="17" height="50" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(371 162)">
+    <title>Week 17 · 0 contributions</title>
+    <path fill="#14183c" d="M0 0h21v54H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 54V0h20"/>
+
+    <rect x="3" y="6" width="17" height="40" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(394 152)">
+    <title>Week 18 · 0 contributions</title>
+    <path fill="#14183c" d="M0 0h21v64H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 64V0h20"/>
+
+    <rect x="3" y="6" width="17" height="50" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(417 160)">
+    <title>Week 19 · 0 contributions</title>
+    <path fill="#172051" d="M0 0h21v56H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 56V0h20"/>
+
+    <rect x="3" y="6" width="17" height="40" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(440 177)">
+    <title>Week 20 · 0 contributions</title>
+    <path fill="#14183c" d="M0 0h21v39H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 39V0h20"/>
+    <path fill="#21214f" d="M3 0v-7h6v-9h2v9h6v7Z"/>
+    <rect x="3" y="6" width="17" height="30" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(463 160)">
+    <title>Week 21 · 0 contributions</title>
+    <path fill="#172051" d="M0 0h21v56H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 56V0h20"/>
+    <path fill="#21214f" d="M3 0v-7h6v-9h2v9h6v7Z"/>
+    <rect x="3" y="6" width="17" height="40" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(486 125)">
+    <title>Week 22 · 0 contributions</title>
+    <path fill="#172051" d="M0 0h21v91H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 91V0h20"/>
+
+    <rect x="3" y="6" width="17" height="80" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(509 178)">
+    <title>Week 23 · 0 contributions</title>
+    <path fill="#14183c" d="M0 0h21v38H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 38V0h20"/>
+    <path fill="#21214f" d="M3 0v-7h6v-9h2v9h6v7Z"/>
+    <rect x="3" y="6" width="17" height="20" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(532 173)">
+    <title>Week 24 · 0 contributions</title>
+    <path fill="#1d2052" d="M0 0h21v43H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 43V0h20"/>
+
+    <rect x="3" y="6" width="17" height="30" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(555 150)">
+    <title>Week 25 · 0 contributions</title>
+    <path fill="#1d2052" d="M0 0h21v66H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 66V0h20"/>
+
+    <rect x="3" y="6" width="17" height="50" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(578 125)">
+    <title>Week 26 · 0 contributions</title>
+    <path fill="#14183c" d="M0 0h21v91H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 91V0h20"/>
+    <path fill="#21214f" d="M3 0v-7h6v-9h2v9h6v7Z"/>
+    <rect x="3" y="6" width="17" height="80" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(601 147)">
+    <title>Week 27 · 2 contributions</title>
+    <path fill="#21204a" d="M0 0h21v69H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 69V0h20"/>
+    <path fill="#21214f" d="M3 0v-7h6v-9h2v9h6v7Z"/>
+    <rect x="3" y="6" width="17" height="60" fill="url(#windows)"/>
+    <use xlink:href="#lit" x="15" y="36" class="lamp0"/><use xlink:href="#lit" x="15" y="6" class="lamp1"/>
+  </g>
+<g transform="translate(624 175)">
+    <title>Week 28 · 3 contributions</title>
+    <path fill="#21204a" d="M0 0h21v41H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 41V0h20"/>
+
+    <rect x="3" y="6" width="17" height="30" fill="url(#windows)"/>
+    <use xlink:href="#lit" x="3" y="6" class="lamp0"/><use xlink:href="#lit" x="15" y="26" class="lamp1"/><use xlink:href="#lit" x="15" y="6" class="lamp0"/>
+  </g>
+<g transform="translate(647 160)">
+    <title>Week 29 · 2 contributions</title>
+    <path fill="#21204a" d="M0 0h21v56H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 56V0h20"/>
+    <path fill="#21214f" d="M3 0v-7h6v-9h2v9h6v7Z"/>
+    <rect x="3" y="6" width="17" height="40" fill="url(#windows)"/>
+    <use xlink:href="#lit" x="3" y="6" class="lamp2"/><use xlink:href="#lit" x="3" y="26" class="lamp0"/>
+  </g>
+<g transform="translate(670 161)">
+    <title>Week 30 · 0 contributions</title>
+    <path fill="#1d2052" d="M0 0h21v55H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 55V0h20"/>
+
+    <rect x="3" y="6" width="17" height="40" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(693 182)">
+    <title>Week 31 · 0 contributions</title>
+    <path fill="#1d2052" d="M0 0h21v34H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 34V0h20"/>
+    <path fill="#21214f" d="M3 0v-7h6v-9h2v9h6v7Z"/>
+    <rect x="3" y="6" width="17" height="20" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(716 157)">
+    <title>Week 32 · 0 contributions</title>
+    <path fill="#172051" d="M0 0h21v59H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 59V0h20"/>
+    <path fill="#21214f" d="M3 0v-7h6v-9h2v9h6v7Z"/>
+    <rect x="3" y="6" width="17" height="50" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(739 180)">
+    <title>Week 33 · 0 contributions</title>
+    <path fill="#172051" d="M0 0h21v36H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 36V0h20"/>
+
+    <rect x="3" y="6" width="17" height="20" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(762 121)">
+    <title>Week 34 · 0 contributions</title>
+    <path fill="#14183c" d="M0 0h21v95H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 95V0h20"/>
+    <path fill="#21214f" d="M3 0v-7h6v-9h2v9h6v7Z"/>
+    <rect x="3" y="6" width="17" height="80" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(785 132)">
+    <title>Week 35 · 0 contributions</title>
+    <path fill="#14183c" d="M0 0h21v84H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 84V0h20"/>
+    <path fill="#21214f" d="M3 0v-7h6v-9h2v9h6v7Z"/>
+    <rect x="3" y="6" width="17" height="70" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(808 128)">
+    <title>Week 36 · 0 contributions</title>
+    <path fill="#1d2052" d="M0 0h21v88H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 88V0h20"/>
+    <path fill="#21214f" d="M3 0v-7h6v-9h2v9h6v7Z"/>
+    <rect x="3" y="6" width="17" height="70" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(831 149)">
+    <title>Week 37 · 0 contributions</title>
+    <path fill="#14183c" d="M0 0h21v67H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 67V0h20"/>
+
+    <rect x="3" y="6" width="17" height="50" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(854 123)">
+    <title>Week 38 · 0 contributions</title>
+    <path fill="#14183c" d="M0 0h21v93H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 93V0h20"/>
+
+    <rect x="3" y="6" width="17" height="80" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(877 166)">
+    <title>Week 39 · 0 contributions</title>
+    <path fill="#14183c" d="M0 0h21v50H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 50V0h20"/>
+    <path fill="#21214f" d="M3 0v-7h6v-9h2v9h6v7Z"/>
+    <rect x="3" y="6" width="17" height="40" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(900 139)">
+    <title>Week 40 · 0 contributions</title>
+    <path fill="#14183c" d="M0 0h21v77H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 77V0h20"/>
+
+    <rect x="3" y="6" width="17" height="60" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(923 174)">
+    <title>Week 41 · 0 contributions</title>
+    <path fill="#14183c" d="M0 0h21v42H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 42V0h20"/>
+
+    <rect x="3" y="6" width="17" height="30" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(946 135)">
+    <title>Week 42 · 7 contributions</title>
+    <path fill="#14183c" d="M0 0h21v81H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 81V0h20"/>
+
+    <rect x="3" y="6" width="17" height="70" fill="url(#windows)"/>
+    <use xlink:href="#lit" x="9" y="6" class="lamp1"/><use xlink:href="#lit" x="15" y="36" class="lamp1"/><use xlink:href="#lit" x="9" y="26" class="lamp0"/><use xlink:href="#lit" x="9" y="56" class="lamp1"/><use xlink:href="#lit" x="3" y="66" class="lamp1"/><use xlink:href="#lit" x="15" y="16" class="lamp2"/><use xlink:href="#lit" x="3" y="26" class="lamp0"/>
+  </g>
+<g transform="translate(969 151)">
+    <title>Week 43 · 0 contributions</title>
+    <path fill="#21204a" d="M0 0h21v65H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 65V0h20"/>
+    <path fill="#21214f" d="M3 0v-7h6v-9h2v9h6v7Z"/>
+    <rect x="3" y="6" width="17" height="50" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(992 162)">
+    <title>Week 44 · 0 contributions</title>
+    <path fill="#21204a" d="M0 0h21v54H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 54V0h20"/>
+    <path fill="#21214f" d="M3 0v-7h6v-9h2v9h6v7Z"/>
+    <rect x="3" y="6" width="17" height="40" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(1015 163)">
+    <title>Week 45 · 0 contributions</title>
+    <path fill="#172051" d="M0 0h21v53H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 53V0h20"/>
+    <path fill="#21214f" d="M3 0v-7h6v-9h2v9h6v7Z"/>
+    <rect x="3" y="6" width="17" height="40" fill="url(#windows)"/>
+
+  </g>
+<g transform="translate(1038 104)">
+    <title>Week 46 · 5 contributions</title>
+    <path fill="#1d2052" d="M0 0h21v112H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 112V0h20"/>
+    <path fill="#21214f" d="M3 0v-7h6v-9h2v9h6v7Z"/>
+    <rect x="3" y="6" width="17" height="100" fill="url(#windows)"/>
+    <use xlink:href="#lit" x="15" y="26" class="lamp2"/><use xlink:href="#lit" x="9" y="46" class="lamp1"/><use xlink:href="#lit" x="3" y="26" class="lamp0"/><use xlink:href="#lit" x="9" y="36" class="lamp2"/><use xlink:href="#lit" x="3" y="96" class="lamp1"/>
+  </g>
+<g transform="translate(1061 71)">
+    <title>Week 47 · 25 contributions</title>
+    <path fill="#1d2052" d="M0 0h21v145H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 145V0h20"/>
+
+    <rect x="3" y="6" width="17" height="130" fill="url(#windows)"/>
+    <use xlink:href="#lit" x="15" y="106" class="lamp0"/><use xlink:href="#lit" x="15" y="46" class="lamp2"/><use xlink:href="#lit" x="3" y="66" class="lamp1"/><use xlink:href="#lit" x="3" y="96" class="lamp1"/><use xlink:href="#lit" x="3" y="26" class="lamp0"/><use xlink:href="#lit" x="9" y="16" class="lamp1"/><use xlink:href="#lit" x="9" y="46" class="lamp0"/><use xlink:href="#lit" x="15" y="56" class="lamp1"/><use xlink:href="#lit" x="9" y="86" class="lamp1"/><use xlink:href="#lit" x="15" y="6" class="lamp1"/><use xlink:href="#lit" x="9" y="26" class="lamp2"/><use xlink:href="#lit" x="15" y="16" class="lamp1"/><use xlink:href="#lit" x="9" y="96" class="lamp0"/><use xlink:href="#lit" x="9" y="36" class="lamp1"/><use xlink:href="#lit" x="9" y="6" class="lamp1"/><use xlink:href="#lit" x="3" y="56" class="lamp1"/><use xlink:href="#lit" x="3" y="6" class="lamp1"/><use xlink:href="#lit" x="15" y="36" class="lamp1"/><use xlink:href="#lit" x="15" y="66" class="lamp2"/><use xlink:href="#lit" x="15" y="26" class="lamp1"/><use xlink:href="#lit" x="9" y="126" class="lamp0"/><use xlink:href="#lit" x="9" y="116" class="lamp0"/><use xlink:href="#lit" x="9" y="106" class="lamp1"/><use xlink:href="#lit" x="3" y="36" class="lamp1"/><use xlink:href="#lit" x="15" y="96" class="lamp2"/>
+  </g>
+<g transform="translate(1084 112)">
+    <title>Week 48 · 7 contributions</title>
+    <path fill="#172051" d="M0 0h21v104H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 104V0h20"/>
+
+    <rect x="3" y="6" width="17" height="90" fill="url(#windows)"/>
+    <use xlink:href="#lit" x="15" y="86" class="lamp2"/><use xlink:href="#lit" x="3" y="46" class="lamp2"/><use xlink:href="#lit" x="9" y="6" class="lamp1"/><use xlink:href="#lit" x="9" y="76" class="lamp2"/><use xlink:href="#lit" x="15" y="26" class="lamp1"/><use xlink:href="#lit" x="15" y="66" class="lamp2"/><use xlink:href="#lit" x="3" y="6" class="lamp2"/>
+  </g>
+<g transform="translate(1107 115)">
+    <title>Week 49 · 11 contributions</title>
+    <path fill="#172051" d="M0 0h21v101H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 101V0h20"/>
+
+    <rect x="3" y="6" width="17" height="90" fill="url(#windows)"/>
+    <use xlink:href="#lit" x="9" y="86" class="lamp1"/><use xlink:href="#lit" x="9" y="56" class="lamp2"/><use xlink:href="#lit" x="15" y="26" class="lamp2"/><use xlink:href="#lit" x="3" y="46" class="lamp1"/><use xlink:href="#lit" x="3" y="86" class="lamp1"/><use xlink:href="#lit" x="9" y="76" class="lamp0"/><use xlink:href="#lit" x="3" y="36" class="lamp2"/><use xlink:href="#lit" x="9" y="16" class="lamp0"/><use xlink:href="#lit" x="3" y="16" class="lamp1"/><use xlink:href="#lit" x="9" y="6" class="lamp1"/><use xlink:href="#lit" x="15" y="16" class="lamp0"/>
+  </g>
+<g transform="translate(1130 147)">
+    <title>Week 50 · 3 contributions</title>
+    <path fill="#14183c" d="M0 0h21v69H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 69V0h20"/>
+
+    <rect x="3" y="6" width="17" height="60" fill="url(#windows)"/>
+    <use xlink:href="#lit" x="15" y="26" class="lamp2"/><use xlink:href="#lit" x="3" y="46" class="lamp0"/><use xlink:href="#lit" x="9" y="26" class="lamp0"/>
+  </g>
+<g transform="translate(1153 129)">
+    <title>Week 51 · 14 contributions</title>
+    <path fill="#21204a" d="M0 0h21v87H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 87V0h20"/>
+
+    <rect x="3" y="6" width="17" height="70" fill="url(#windows)"/>
+    <use xlink:href="#lit" x="3" y="36" class="lamp1"/><use xlink:href="#lit" x="9" y="26" class="lamp0"/><use xlink:href="#lit" x="3" y="56" class="lamp0"/><use xlink:href="#lit" x="9" y="56" class="lamp0"/><use xlink:href="#lit" x="9" y="36" class="lamp1"/><use xlink:href="#lit" x="15" y="66" class="lamp2"/><use xlink:href="#lit" x="3" y="26" class="lamp0"/><use xlink:href="#lit" x="3" y="46" class="lamp1"/><use xlink:href="#lit" x="15" y="26" class="lamp2"/><use xlink:href="#lit" x="3" y="16" class="lamp0"/><use xlink:href="#lit" x="3" y="6" class="lamp2"/><use xlink:href="#lit" x="9" y="6" class="lamp0"/><use xlink:href="#lit" x="15" y="16" class="lamp1"/><use xlink:href="#lit" x="9" y="16" class="lamp1"/>
+  </g>
+<g transform="translate(1176 143)">
+    <title>Week 52 · 0 contributions</title>
+    <path fill="#14183c" d="M0 0h21v73H0Z"/>
+    <path stroke="#4c4886" stroke-width="1.5" fill="none" d="M.5 73V0h20"/>
+
+    <rect x="3" y="6" width="17" height="60" fill="url(#windows)"/>
+
+  </g>
+
+ <rect y="216" width="1200" height="66" fill="url(#sea)"/>
+ <g class="water"><path d="M309 247h25" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M1006 222h4" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M121 264h12" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M34 264h17" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M691 254h6" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M968 223h13" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M746 219h29" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M1168 250h19" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M711 243h27" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M810 227h22" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M1019 249h38" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M220 275h35" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M759 228h16" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M492 236h11" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M521 225h12" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M100 222h23" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M158 218h12" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M722 269h11" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M316 268h34" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M307 269h38" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M623 222h12" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M828 254h12" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M1064 254h29" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M906 277h28" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M179 222h29" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M1065 264h20" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M999 259h27" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M619 271h31" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M1133 228h23" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M1116 239h32" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M126 247h31" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M637 245h38" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M124 252h29" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M1192 226h6" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M733 243h33" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M1056 235h7" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M1064 228h11" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M1022 231h32" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M1079 270h27" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M99 252h32" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M230 265h9" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M562 243h22" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M27 259h33" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M773 221h21" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M964 256h31" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M81 273h37" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M1190 262h4" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M655 220h19" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M352 255h37" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M72 252h31" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M425 239h19" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M1142 238h4" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M1007 257h30" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M146 269h23" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M34 269h27" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M341 250h14" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M868 237h34" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M1208 256h26" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M1099 236h22" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M550 269h35" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M468 232h23" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M1109 250h32" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M222 253h4" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M223 261h7" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M893 251h24" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M100 221h30" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M478 220h12" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M32 225h25" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M11 253h29" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M168 267h12" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M623 270h11" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M810 263h20" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M186 249h20" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M154 259h29" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M89 271h22" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M676 230h24" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M1067 222h31" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M1014 268h17" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M534 265h25" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M582 241h19" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M484 254h21" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M179 259h35" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M148 277h34" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M1160 221h16" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M603 224h22" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M524 254h38" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M343 223h10" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M880 225h19" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M539 235h22" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M709 241h24" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M85 233h28" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M803 249h22" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M562 248h36" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M330 256h38" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M494 243h6" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M992 274h35" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M335 269h38" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M913 237h26" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M776 253h7" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M997 265h20" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M630 258h34" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M1165 237h26" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M184 223h14" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M798 233h23" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M896 274h31" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M1045 249h31" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M1139 276h33" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M411 230h24" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M810 235h32" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M613 218h10" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M961 239h22" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M437 244h36" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M303 233h11" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M555 276h26" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M45 252h31" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M846 232h30" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M658 254h18" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M351 239h17" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M892 235h10" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M744 239h30" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M1059 218h34" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M20 246h20" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M90 222h26" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M148 262h32" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M890 248h13" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M881 266h37" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M267 244h12" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M196 237h20" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M96 220h28" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M366 257h14" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M112 275h35" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M115 247h16" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M828 226h13" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M147 251h14" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M1104 268h19" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M108 273h4" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M128 271h35" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M669 277h6" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M879 264h4" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M1074 275h35" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M1202 268h22" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M0 270h19" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M556 232h25" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M395 268h38" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M395 242h36" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M359 257h37" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M955 230h15" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M9 272h17" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M984 220h30" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M258 247h15" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M84 218h35" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M1045 278h35" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M646 228h35" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M762 277h28" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M124 272h27" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M149 254h35" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M782 272h6" stroke="#9883cc" stroke-width="2" opacity=".58"/><path d="M286 242h13" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M137 258h33" stroke="#7364ad" stroke-width="2" opacity=".58"/><path d="M1145 263h18" stroke="#9883cc" stroke-width="2" opacity=".58"/></g>
+ <g class="water" style="animation-delay:-3s"><path d="M328 267h30" stroke="#ffb287" stroke-width="2"/><path d="M764 264h32" stroke="#bde8ff" stroke-width="2"/><path d="M1057 258h9" stroke="#ffb287" stroke-width="2"/><path d="M313 261h13" stroke="#ffb287" stroke-width="2"/><path d="M818 236h19" stroke="#bde8ff" stroke-width="2"/><path d="M1036 248h31" stroke="#ffb287" stroke-width="2"/><path d="M328 222h23" stroke="#ffb287" stroke-width="2"/><path d="M815 237h8" stroke="#bde8ff" stroke-width="2"/><path d="M1060 221h14" stroke="#ffb287" stroke-width="2"/><path d="M300 228h9" stroke="#ffb287" stroke-width="2"/><path d="M767 240h31" stroke="#bde8ff" stroke-width="2"/><path d="M1068 242h16" stroke="#ffb287" stroke-width="2"/><path d="M297 276h14" stroke="#ffb287" stroke-width="2"/><path d="M780 241h19" stroke="#bde8ff" stroke-width="2"/><path d="M1042 276h28" stroke="#ffb287" stroke-width="2"/><path d="M289 268h20" stroke="#ffb287" stroke-width="2"/><path d="M769 241h22" stroke="#bde8ff" stroke-width="2"/><path d="M1056 249h14" stroke="#ffb287" stroke-width="2"/><path d="M278 267h15" stroke="#ffb287" stroke-width="2"/><path d="M802 274h29" stroke="#bde8ff" stroke-width="2"/><path d="M1050 273h18" stroke="#ffb287" stroke-width="2"/><path d="M323 218h9" stroke="#ffb287" stroke-width="2"/><path d="M770 254h31" stroke="#bde8ff" stroke-width="2"/><path d="M1066 267h35" stroke="#ffb287" stroke-width="2"/><path d="M273 239h29" stroke="#ffb287" stroke-width="2"/><path d="M792 224h19" stroke="#bde8ff" stroke-width="2"/><path d="M1072 219h12" stroke="#ffb287" stroke-width="2"/><path d="M296 244h11" stroke="#ffb287" stroke-width="2"/><path d="M770 259h35" stroke="#bde8ff" stroke-width="2"/><path d="M1079 227h33" stroke="#ffb287" stroke-width="2"/><path d="M304 273h20" stroke="#ffb287" stroke-width="2"/><path d="M765 246h20" stroke="#bde8ff" stroke-width="2"/><path d="M1065 222h13" stroke="#ffb287" stroke-width="2"/><path d="M312 236h16" stroke="#ffb287" stroke-width="2"/><path d="M818 264h18" stroke="#bde8ff" stroke-width="2"/><path d="M1070 247h20" stroke="#ffb287" stroke-width="2"/><path d="M322 262h35" stroke="#ffb287" stroke-width="2"/><path d="M766 220h31" stroke="#bde8ff" stroke-width="2"/><path d="M1063 247h11" stroke="#ffb287" stroke-width="2"/><path d="M300 257h20" stroke="#ffb287" stroke-width="2"/><path d="M816 222h25" stroke="#bde8ff" stroke-width="2"/><path d="M1076 230h31" stroke="#ffb287" stroke-width="2"/><path d="M320 248h9" stroke="#ffb287" stroke-width="2"/><path d="M764 247h19" stroke="#bde8ff" stroke-width="2"/><path d="M1058 245h12" stroke="#ffb287" stroke-width="2"/><path d="M278 237h25" stroke="#ffb287" stroke-width="2"/><path d="M815 256h21" stroke="#bde8ff" stroke-width="2"/><path d="M1043 262h18" stroke="#ffb287" stroke-width="2"/><path d="M308 259h11" stroke="#ffb287" stroke-width="2"/><path d="M817 267h17" stroke="#bde8ff" stroke-width="2"/><path d="M1063 239h23" stroke="#ffb287" stroke-width="2"/><path d="M297 231h22" stroke="#ffb287" stroke-width="2"/><path d="M767 231h30" stroke="#bde8ff" stroke-width="2"/><path d="M1081 248h19" stroke="#ffb287" stroke-width="2"/><path d="M294 227h9" stroke="#ffb287" stroke-width="2"/><path d="M777 225h22" stroke="#bde8ff" stroke-width="2"/></g>
+ <path d="M0 216H1200" stroke="#0c1230" stroke-width="9"/>
+ <path d="M0 212H1200" stroke="#8184d6" stroke-width="2"/>
+ <g class="car" style="animation-delay:-4s"><path d="M0 211v-6h6l6-7h15l7 7h6v6Z" fill="#090c20"/><path d="M5 206L-53 211H5Z" fill="#c9faff" opacity=".62"/><circle cx="3" cy="207" r="2" fill="white"/><circle cx="38" cy="207" r="2" fill="#ff706d"/></g><g class="car" style="animation-delay:-11s"><path d="M0 211v-6h6l6-7h15l7 7h6v6Z" fill="#090c20"/><path d="M5 206L-53 211H5Z" fill="#c9faff" opacity=".62"/><circle cx="3" cy="207" r="2" fill="white"/><circle cx="38" cy="207" r="2" fill="#ff706d"/></g>
+ <g font-family="Arial,sans-serif" font-size="21" letter-spacing="2" font-weight="700" fill="#b6edff"><text x="32" y="47">14 Dec 2025 – 12 Dec 2026</text></g>
+</g></svg>
