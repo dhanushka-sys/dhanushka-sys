@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="282" viewBox="0 0 1200 282" role="img" aria-labelledby="title desc">
-<title id="title">Dhanushka’s GitHub calendar · 21 Dec 2025 – 23 Dec 2026</title>
+<title id="title">Dhanushka’s GitHub calendar · 21 Dec 2025 – 24 Dec 2026</title>
 <desc id="desc">From left to right, 53 weekly towers with 2841 illuminated windows, one per contribution.</desc>
 <defs>
  <clipPath id="frame"><rect width="1200" height="282" rx="22"/></clipPath>
@@ -567,5 +567,5 @@
  <path d="M0 216H1200" stroke="#0c1230" stroke-width="9"/>
  <path d="M0 212H1200" stroke="#8184d6" stroke-width="2"/>
  <g class="car" style="animation-delay:-4s"><path d="M0 211v-6h6l6-7h15l7 7h6v6Z" fill="#090c20"/><path d="M5 206L-53 211H5Z" fill="#c9faff" opacity=".62"/><circle cx="3" cy="207" r="2" fill="white"/><circle cx="38" cy="207" r="2" fill="#ff706d"/></g><g class="car" style="animation-delay:-11s"><path d="M0 211v-6h6l6-7h15l7 7h6v6Z" fill="#090c20"/><path d="M5 206L-53 211H5Z" fill="#c9faff" opacity=".62"/><circle cx="3" cy="207" r="2" fill="white"/><circle cx="38" cy="207" r="2" fill="#ff706d"/></g>
- <g font-family="Arial,sans-serif" font-size="24" letter-spacing="1" font-weight="700" fill="#b6edff"><text x="32" y="39">21 Dec 2025 – 23 Dec 2026</text><text x="1168" y="39" text-anchor="end" fill="#ffe496">2,841 contributions</text></g>
+ <g font-family="Arial,sans-serif" font-size="24" letter-spacing="1" font-weight="700" fill="#b6edff"><text x="32" y="39">21 Dec 2025 – 24 Dec 2026</text><text x="1168" y="39" text-anchor="end" fill="#ffe496">2,841 contributions</text></g>
 </g></svg>
