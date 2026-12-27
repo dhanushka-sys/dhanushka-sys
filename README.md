@@ -25,14 +25,20 @@ When I open an unfamiliar repository, I often start with one question. **Where d
 
 [Sample app](https://github.com/dhanushka-sys/CodeScope/tree/main/fixtures/next-express-prisma) → [Page](https://github.com/dhanushka-sys/CodeScope/blob/effecc825c10a547bf30cd2c85d0819c05b7b0f3/fixtures/next-express-prisma/app/page.tsx#L2) · [Route](https://github.com/dhanushka-sys/CodeScope/blob/effecc825c10a547bf30cd2c85d0819c05b7b0f3/fixtures/next-express-prisma/server/app.ts#L7-L11) · [Query](https://github.com/dhanushka-sys/CodeScope/blob/effecc825c10a547bf30cd2c85d0819c05b7b0f3/fixtures/next-express-prisma/server/services/products.ts#L5-L7)
 
+## Open-source projects
+
+I maintain developer tools and backend prototypes, with an emphasis on reproducible examples and clear source evidence.
+
+- **[CodeScope](https://github.com/dhanushka-sys/CodeScope)** (MIT): explore static request flows across React, Next.js, Express and Prisma. [Run locally](https://github.com/dhanushka-sys/CodeScope#run-locally) · [Contributing guide](https://github.com/dhanushka-sys/CodeScope/blob/main/CONTRIBUTING.md) · [Known limitations](https://github.com/dhanushka-sys/CodeScope/blob/main/docs/KNOWN_LIMITATIONS.md).
+- **[OpenStock](https://github.com/dhanushka-sys/OpenStock)** (MIT): an early-stage modular inventory system with a focus on tenant isolation and auditability. [Contributing](https://github.com/dhanushka-sys/OpenStock/blob/develop/CONTRIBUTING.md).
+
 ## More of my work
 
 | Project | What I built |
 | --- | --- |
 | [Fixiq](https://github.com/dhanushka-sys/Fixiq) | A repair log that helps technicians compare recurring faults with earlier diagnoses and fixes. |
 | [SmartCity360](https://github.com/dhanushka-sys/SmartCity360) | A Java simulation that routes resident complaints through a chain of handlers, from local staff to city management. |
-| [OpenStock](https://github.com/dhanushka-sys/OpenStock) | Access controls and audit records for an inventory prototype that serves multiple organisations. |
-| [FileMate](https://github.com/dhanushka-sys/filemate) | A Python utility that organises files by type and content. |
+| [FileMate](https://github.com/dhanushka-sys/filemate) | A planned Python utility for organising files by type and content. |
 
 ## My toolkit
 
